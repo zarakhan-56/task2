@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Nested List</title>
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: #e2e8f0;
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            width: 600px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #38bdf8;
+            margin: 10px 0 15px;
+            font-size: 22px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 12px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .full {
+            grid-column: span 2;
+        }
+
+        h2 {
+            margin: 0 0 6px;
+            font-size: 16px;
+            color: #22c55e;
+        }
+
+        ul, ol {
+            margin: 0;
+            padding-left: 18px;
+        }
+
+        li {
+            margin: 3px 0;
+            font-size: 13px;
+        }
+
+        /* Color Levels */
+        ul li { color: #facc15; }
+        ul ul li { color: #60a5fa; }
+        ul ul ul li { color: #f472b6; }
+        ol li { color: #a78bfa; }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>HTML Nested List</h1>
+
+    <div class="grid">
+
+        <!-- Fruits -->
+        <div class="card">
+            <h2>Fruits</h2>
+            <ul>
+                <li>Fruits
+                    <ul type="circle">
+                        <li>Mango</li>
+                        <li>Apple
+                            <ul type="square">
+                                <li>Red Apple</li>
+                                <li>Green Apple</li>
+                            </ul>
+                        </li>
+                        <li>Banana</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Vegetables -->
+        <div class="card">
+            <h2>Vegetables</h2>
+            <ul>
+                <li>Vegetables
+                    <ul type="circle">
+                        <li>Carrot</li>
+                        <li>Spinach</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Steps -->
+        <div class="card full">
+            <h2>Steps Section</h2>
+            <ol>
+                <li>Step One</li>
+                <li>Step Two
+                    <ol>
+                        <li>Sub-step A</li>
+                        <li>Sub-step B</li>
+                    </ol>
+                </li>
+                <li>Step Three</li>
+            </ol>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
